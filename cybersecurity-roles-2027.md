@@ -1,15 +1,13 @@
-# Hottest Cybersecurity Roles for 2027 (With 3 Free Resources for Each)
+# 5 Cybersecurity Roles to Go After in 2027 (With 3 Free Resources for Each)
 
-Hi, I'm Eva. These are the cybersecurity roles employers are hiring for going into 2027. I picked them from 2026 job posting data and workforce studies, not from hype.
+Hi, I'm Eva. These are the five cybersecurity roles I'd go after in 2027. Every one is backed by 2026 hiring data, and the sources are at the bottom of this page.
 
-For each role you get what the job is, why it's hot, and three free resources to start preparing today.
+For each role you get what the job is, the data behind it, and three free resources to start preparing today.
 
 **How to use this page:**
 - Pick one role. Not three
 - Finish the three resources for that role before you look at another one
 - Brand new? Do my [2027 Roadmap](https://github.com/evabenn/cybersecurity-resources/blob/main/cybersecurity-roadmap-2027.md) first, then come back and pick a role
-
-Heads up. Hiring is slower overall. US cybersecurity job postings fell 26% in the first nine months of 2026. The roles below are where employers still say they need people.
 
 ## Jump to a role
 
@@ -17,10 +15,7 @@ Heads up. Hiring is slower overall. US cybersecurity job postings fell 26% in th
 2. [AI Red Teamer](#2-ai-red-teamer)
 3. [AI Governance and Risk Analyst](#3-ai-governance-and-risk-analyst)
 4. [Cloud Security Engineer](#4-cloud-security-engineer)
-5. [Security Engineer](#5-security-engineer)
-6. [SOC Analyst](#6-soc-analyst)
-7. [Application Security Engineer](#7-application-security-engineer)
-8. [Incident Responder (DFIR)](#8-incident-responder-dfir)
+5. [SOC Analyst](#5-soc-analyst)
 
 ---
 
@@ -28,7 +23,11 @@ Heads up. Hiring is slower overall. US cybersecurity job postings fell 26% in th
 
 **What you do:** You secure the AI systems a company builds and uses. That means the models, the data, the agents, and the apps around them.
 
-**Why it's hot:** US job postings for this role grew 268% in the first nine months of 2026. AI is also the number one skills need on security teams, named by 41% of people in ISC2's workforce study. It is still a small field, about 2,400 postings, so skills matter more than titles here.
+**The data:**
+- US job postings for this role grew 268% in the first nine months of 2026, to about 2,400 (CyberSN)
+- 72% of organizations say they created or filled a new AI security role. For 32%, that role was AI security engineer (SANS 2026 workforce report)
+- 856 open postings in the SANS job tracker in September 2026, with a median advertised salary of $140,000
+- The share of security job postings that ask for AI skills doubled in a year across G7 countries, from 14.2% to 28.5% (AI Workforce Consortium)
 
 | Resource | What You Get (Free) |
 |----------|---------------------|
@@ -40,9 +39,12 @@ Heads up. Hiring is slower overall. US cybersecurity job postings fell 26% in th
 
 ## 2. AI Red Teamer
 
-**What you do:** You attack AI systems before real attackers do. Prompt injection, jailbreaks, data leaks, and agents that do things they shouldn't.
+**What you do:** You attack AI systems before real attackers do, and you copy the way real threat actors work. Prompt injection, jailbreaks, data leaks, and agents that do things they shouldn't.
 
-**Why it's hot:** SANS looked at 6,193 security job postings in September 2026 and found 1,654 focused on AI. AI Red Team Engineer is one of the four AI roles it says employers are hiring for.
+**The data:**
+- Attacks by AI-enabled adversaries rose 89% in 2025 (CrowdStrike 2026 Global Threat Report)
+- AI is the number one skills need on security teams, named by 41% of people in ISC2's workforce study
+- SANS lists AI Red Team Engineer as one of four AI security roles employers already hire for by name. It is a small field today, with 88 open postings in the SANS job tracker in September 2026 and a median advertised salary of $124,000
 
 | Resource | What You Get (Free) |
 |----------|---------------------|
@@ -54,23 +56,30 @@ Heads up. Hiring is slower overall. US cybersecurity job postings fell 26% in th
 
 ## 3. AI Governance and Risk Analyst
 
-**What you do:** You set the rules for how a company uses AI safely. You assess AI risk, write policy, and map it to frameworks and laws.
+**What you do:** You set the rules for how a company uses AI safely. You assess AI risk, write policy, and map it to standards and laws like ISO 42001, the NIST AI Risk Management Framework, and the EU AI Act.
 
-**Why it's hot:** SANS lists AI Governance and Security Risk Lead among the AI roles employers are hiring for. In ISC2's study, risk assessment (29%) and GRC (27%) are both top skills needs. A good path if you like writing and strategy more than code.
+**The data:**
+- The EU AI Act's rules for stand-alone high-risk AI systems apply from December 2, 2027
+- 30% of organizations say they created or filled an AI governance analyst role (SANS 2026 workforce report)
+- The share of organizations that say regulation affects their security hiring went from 40% to 95% in one year (SANS 2026 workforce report)
+- 426 open postings in the SANS job tracker in September 2026, with a median advertised salary of $146,000
 
 | Resource | What You Get (Free) |
 |----------|---------------------|
 | [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) | The US framework for managing AI risk. Start here for AI governance |
-| [NIST RMF online courses](https://csrc.nist.gov/projects/risk-management/rmf-courses) | Four free self-guided courses on the Risk Management Framework and SP 800-53 |
-| [OWASP AI Exchange](https://owaspai.org/) | Free community guide to securing AI systems |
+| [ISO/IEC 42001 overview (ISO)](https://www.iso.org/standard/42001) | ISO's own page on the AI management system standard. The overview and the sample are free to read. The full standard is paid, and you don't need to buy it to learn what it covers |
+| [EU AI Act Explorer](https://artificialintelligenceact.eu/) | The full text of the Act, a ten-minute summary, and a compliance checker, from the Future of Life Institute |
 
 ---
 
 ## 4. Cloud Security Engineer
 
-**What you do:** You secure what a company runs in AWS, Azure, or Google Cloud. Identities, permissions, networks, and data.
+**What you do:** You secure what a company runs in AWS, Azure, or Google Cloud. Identities, permissions, networks, and data. All this AI runs on that infrastructure.
 
-**Why it's hot:** Cloud security is the top technical skill hiring managers look for in ISC2's study, and 36% of people say their team needs more of it. Cloud Security Engineer is 9% of security job postings across G7 countries.
+**The data:**
+- 70% of organizations run generative AI workloads in production, and 64% have AI agents running in live environments (Check Point 2026 Cloud Security Report)
+- 74% of organizations report a shortage of qualified security people, and 59% say they are still in the early stages of cloud security maturity (Fortinet 2026 State of Cloud Security Report)
+- Cloud security is the top technical skill hiring managers look for, and 36% of people say their team needs more of it (ISC2)
 
 | Resource | What You Get (Free) |
 |----------|---------------------|
@@ -80,69 +89,37 @@ Heads up. Hiring is slower overall. US cybersecurity job postings fell 26% in th
 
 ---
 
-## 5. Security Engineer
+## 5. SOC Analyst
 
-**What you do:** You build and run the defenses. Identity, endpoint, network, and logging tools. You automate what you can.
+**What you do:** You investigate alerts and decide what is a real attack. AI now does more of the first-pass triage, so your job is to run the investigation and check the AI's work.
 
-**Why it's hot:** Security Engineer is the most common title in security job postings across G7 countries, at 18%. Security engineering is a skills need for 27% of people in ISC2's study.
-
-| Resource | What You Get (Free) |
-|----------|---------------------|
-| [Practical Security Fundamentals (TCM Security)](https://tcm-sec.com/academy/practical-security-fundamentals/) | 8.5 hour intro to security concepts, threats, and mitigations with hands-on labs using real tools |
-| [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) | The full book, free to read online. The friendliest way into Python |
-| [Wazuh](https://wazuh.com/) | Open source SIEM and XDR. Install it at home and send it your own logs |
-
----
-
-## 6. SOC Analyst
-
-**What you do:** You watch the alerts, investigate what looks wrong, and decide what is a real attack.
-
-**Why it's hot:** SOC Analyst is 12% of security job postings across G7 countries. SANS also says entry-level security postings have not dropped because of AI.
+**The data:**
+- 79% of SOCs use AI tools, but only 36% have built them into a defined workflow. A shortage of skilled staff is still the top SOC challenge (SANS 2026 SOC Survey)
+- SOC Analyst is 12% of security job postings across G7 countries (AI Workforce Consortium)
+- The bar is going up. 37% of SOC professionals expect higher requirements for entry-level roles, and 41% expect new roles in AI oversight, validation, and orchestration (Swimlane survey of 500 SOC professionals)
 
 | Resource | What You Get (Free) |
 |----------|---------------------|
 | [KC7](https://kc7cyber.com/) | Free for players. You investigate an intrusion in real-looking logs. Start with [A Rap Beef](https://kc7cyber.com/go/beef), then [KQL 101](https://kc7cyber.com/go/take10) |
-| [SOC Core Skills with John Strand](https://www.youtube.com/playlist?list=PL-4fuTjKox5daG-Fdii8sIdj7nOdX70aW) | The full class on YouTube |
-| [Blue Team Labs Online](https://blueteamlabs.online/) | Free account. All Challenges are free. Investigations are the paid part |
-
----
-
-## 7. Application Security Engineer
-
-**What you do:** You find and fix security bugs in the software a company builds, and you help developers ship safer code.
-
-**Why it's hot:** Application security is a skills need for 28% of people in ISC2's study, right behind AI, cloud, and risk assessment.
-
-| Resource | What You Get (Free) |
-|----------|---------------------|
-| [PortSwigger Web Security Academy](https://portswigger.net/web-security) | 100% free lessons and labs, from beginner to expert |
-| [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/) | A deliberately insecure web app to attack |
-| [GitHub Secure Code Game](https://securitylab.github.com/secure-code-game/) | Find and fix vulnerable code in your browser |
-
----
-
-## 8. Incident Responder (DFIR)
-
-**What you do:** When a company gets hacked, you figure out what happened, stop it, and help recover.
-
-**Why it's hot:** Incident response shows up in 18% of UK security job postings. Digital forensics and incident response is a skills need for 22% of people in ISC2's study.
-
-| Resource | What You Get (Free) |
-|----------|---------------------|
-| [13Cubed on YouTube](https://www.youtube.com/@13Cubed) | Clear videos on Windows, Linux, and macOS forensics and incident response |
-| [CyberDefenders](https://cyberdefenders.org/blueteam-ctf-challenges/) | Free account. Do the labs that are not tagged Premium |
-| [The DFIR Report](https://thedfirreport.com/) | Free public reports on real intrusions, start to finish |
+| [Microsoft Learn: Enhance security operations by using Microsoft Security Copilot](https://learn.microsoft.com/en-us/training/paths/security-copilot-and-ai) | Beginner learning path on how an AI assistant and AI agents work inside a SOC, with guided simulations |
+| [Kusto Detective Agency](https://detective.kusto.io/) | A detective game from Microsoft that teaches KQL, the query language behind KC7 and Microsoft's SOC tools |
 
 ---
 
 ## Where the numbers come from
 
-- [ISC2 Cybersecurity Workforce Study 2025](https://www.isc2.org/Insights/2025/12/2025-ISC2-Cybersecurity-Workforce-Study): 16,029 security professionals surveyed. Source for the skills need percentages
 - [CyberSN Cybersecurity Jobs Report, reported by SecurityWeek](https://www.securityweek.com/us-cybersecurity-job-postings-fall-26-as-ai-security-engineer-demand-soars-/): US job postings from January to September 2026 compared with the same months of 2025
-- [SANS job posting analysis, reported by GovInfoSecurity](https://www.govinfosecurity.com/more-more-cyber-jobs-require-ai-expertise-a-33170): a snapshot of 6,193 active postings from September 2026
+- [SANS 2026 Cybersecurity Workforce Research Report, reported by SC Media](https://www.scworld.com/news/ai-related-job-cuts-mostly-hit-entry-level-roles-as-ai-skills-become-essential): more than 900 security leaders and HR professionals surveyed
+- [SANS Cybersecurity Job Market Tracker](https://www.sans.org/for-organizations/workforce/resources-hub): open postings and median advertised salaries, week of September 14, 2026
+- [SANS AI Cybersecurity Careers Guide](https://www.sans.org/white-papers/sans-ai-cybersecurity-careers-guide): the AI security roles employers hire for by name. Free, no login
+- [ISC2 Cybersecurity Workforce Study 2025](https://www.isc2.org/Insights/2025/12/2025-ISC2-Cybersecurity-Workforce-Study): 16,029 security professionals surveyed
 - [AI Workforce Consortium research, reported by Help Net Security](https://www.helpnetsecurity.com/?p=382509): job postings across G7 countries from April 2024 to March 2026
-- [Cyber security skills in the UK labour market 2026](https://www.gov.uk/government/publications/cyber-security-skills-in-the-uk-labour-market-2026/cyber-security-skills-in-the-uk-labour-market-2026): UK government analysis of 34,932 job postings from 2025
+- [CrowdStrike 2026 Global Threat Report, reported by Infosecurity Magazine](https://www.infosecurity-magazine.com/news/ai-powered-cyberattacks-up/)
+- [EU AI Act update from Orrick](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes): the new dates for high-risk AI systems
+- [Check Point 2026 Cloud Security Report](https://blog.checkpoint.com/securing-the-cloud/2026-cloud-security-report-why-traditional-network-cloud-and-security-architecture-are-lagging-behind-the-ai-transformation/)
+- [Fortinet 2026 State of Cloud Security Report](https://fortinet.com/blog/cloud-security/2026-cloud-security-report-data-reveals-complexity-gap): 1,163 security leaders and professionals surveyed
+- [SANS 2026 SOC Survey](https://www.sans.org/research/security-operations-report): 444 practitioners and 69 security leaders surveyed
+- [Swimlane SOC survey, reported by Dark Reading](https://www.darkreading.com/cybersecurity-careers/ai-reshapes-soc-career-ladder): 500 SOC professionals in the US and UK
 
 Job postings are not the same as hires. Use these numbers as a signal, not a guarantee.
 
