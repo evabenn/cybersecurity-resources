@@ -13,7 +13,7 @@ I created this resource because cybersecurity isn’t just one job—it’s a wh
 
 - **[My 2027 Roadmap (Start Here)](https://github.com/evabenn/cybersecurity-resources/blob/main/cybersecurity-roadmap-2027.md)**: The four-step roadmap I'd follow to get into cybersecurity from scratch, with free resources for every step.
 - **[The Big List: Free Resources by Domain](https://github.com/evabenn/cybersecurity-resources/blob/main/free-resources-by-domain.md)**: 350+ free resources grouped by domain: fundamentals, blue team, red team, AI security, IoT and hardware hacking, cloud, GRC, and more.
-- **[Hottest Cybersecurity Roles for 2027](https://github.com/evabenn/cybersecurity-resources/blob/main/cybersecurity-roles-2027.md)**: The eight roles employers are hiring for going into 2027, with three free resources to prepare for each.
+- **[5 Cybersecurity Roles to Go After in 2027](https://github.com/evabenn/cybersecurity-resources/blob/main/cybersecurity-roles-2027.md)**: The five roles I'd go after in 2027, the hiring data behind each one, and three free resources to prepare for each.
 - **[Career Pathways Table](https://github.com/evabenn/cybersecurity-resources/blob/main/cybersecurity-career-paths.md)**: A clear breakdown of the most common cybersecurity careers—what each role does, who it’s great for, skills you’ll need, and the tools you should know.
 - **Free Hands-On Practice:** Direct links to free, practical labs, environments, and games (like [KC7](https://kc7.com/)) so you can build real-world skills, not just theory.
 - **Community & Nonprofit Groups:** Find your people. Get mentorship, support, and opportunities from trusted industry communities and nonprofits.
