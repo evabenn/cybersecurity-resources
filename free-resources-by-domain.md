@@ -100,6 +100,7 @@ IT basics, security basics, Linux, and a little code. Don't skip this.
 | [Blue Team Junior Analyst Pathway (Security Blue Team, now on Centri)](https://www.centri.org/courses/blue-team-junior-analyst-pathway-bundle) | Six free intro courses: network analysis, OSINT, digital forensics, dark web operations, threat hunting, vulnerability management |
 | [TryHackMe: free defensive security rooms](https://tryhackme.com/resources/blog/free-defensive-security-training) | A list of about 60 free rooms on SOC, SIEM, forensics, and traffic analysis |
 | [Blue Team Labs Online](https://blueteamlabs.online/) | Free account. All Challenges are free. Investigations are the paid part |
+| [SOC Home Lab](https://github.com/szzxli/soc-home-lab) | Browser-based SOC home lab with CISA KEV hunt packs and detection demos, no install. |
 | [CyberDefenders](https://cyberdefenders.org/blueteam-ctf-challenges/) | Free account. Do the labs that are not tagged Premium |
 | [Splunk: free courses](https://www.splunk.com/en_us/training/free-courses/overview.html) | Free self-paced courses like Intro to Splunk, Using Fields, and Intro to Dashboards |
 | [Splunk Boss of the SOC v3 dataset](https://github.com/splunk/botsv3) | A full attack dataset to load into Splunk and investigate |
